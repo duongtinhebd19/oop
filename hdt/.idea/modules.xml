@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../O1002_Chuanhoahoten/O1002_Chuanhoahoten.iml" filepath="$PROJECT_DIR$/../O1002_Chuanhoahoten/O1002_Chuanhoahoten.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../O1006_Ucln/O1006_Ucln.iml" filepath="$PROJECT_DIR$/../O1006_Ucln/O1006_Ucln.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../O1011/O1011.iml" filepath="$PROJECT_DIR$/../O1011/O1011.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../O2001/O2001.iml" filepath="$PROJECT_DIR$/../O2001/O2001.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../O2002/O2002.iml" filepath="$PROJECT_DIR$/../O2002/O2002.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hdt.iml" filepath="$PROJECT_DIR$/hdt.iml" />
+    </modules>
+  </component>
+</project>
